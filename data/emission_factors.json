@@ -1,0 +1,18 @@
+{
+  "electricity_kwh": {
+    "description": "Grid electricity per kWh (kg CO2e/kWh)",
+    "default_factor": 0.82
+  },
+  "diesel_l": {
+    "description": "Diesel per litre (kg CO2e/L)",
+    "default_factor": 2.68
+  },
+  "gas_m3": {
+    "description": "Natural gas per m^3 (kg CO2e/m3)",
+    "default_factor": 1.9
+  },
+  "vehicle_km": {
+    "description": "Average car per km (kg CO2e/km)",
+    "default_factor": 0.21
+  }
+}
